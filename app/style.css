@@ -238,7 +238,7 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
   box-shadow: 0 4px 9px #6f42252b;
 }
 .hero-buttons a:where(:not(:first-child)) { background: #d4b77d; color: #2d231a; box-shadow: 0 4px 9px #6f422524; }
-.hero-buttons a.steam-cta:where(:last-child):is(:hover, :focus-visible) { background: #a85536; color: #fff9f0; }
+.hero-buttons a.steam-cta:where(:last-child:not(:first-child)):is(:hover, :focus-visible) { background: #a85536; color: #fff9f0; }
 .hero-photo { box-shadow: 0 11px 20px #7953314f, 0 2px 6px #79533135; }
 .hero-photo::before {
   border-color: #86613e;

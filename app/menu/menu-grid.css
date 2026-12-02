@@ -12,7 +12,8 @@
   letter-spacing: -.035em;
 }
 .menu-page-header p { margin: .4rem 0 0; font-size: clamp(1rem, 1.45vw, 1.25rem); }
-.reems-full-menu a { color: #815538; text-underline-offset: .25em; }
+.reems-full-menu-inner > a { color: #815538; text-underline-offset: .25em; }
+.hero-buttons.menu-back { margin-block: 0 .9rem; }
 .menu-grid-controls, .menu-grid-filters {
   display: flex;
   align-items: center;
