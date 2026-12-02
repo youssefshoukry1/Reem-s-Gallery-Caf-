@@ -1,0 +1,59 @@
+.circular-testimonials {
+  max-width: 64rem;
+  margin-inline: auto;
+  overflow: clip;
+}
+.circular-testimonials-stack {
+  display: grid;
+  justify-items: center;
+  margin: 0;
+  padding: clamp(1.75rem, 3.5vw, 3rem) 0 .85rem;
+  list-style: none;
+  perspective: 75rem;
+}
+.circular-testimonials-slide {
+  display: grid;
+  grid-area: 1 / 1;
+  width: min(100%, 24rem);
+  min-width: 0;
+  z-index: 0;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-17%) scale(.82);
+  transition: transform .68s cubic-bezier(.22, .72, .24, 1), opacity .42s ease;
+}
+.circular-testimonials-slide[data-position="active"] { z-index: 2; opacity: 1; transform: none; pointer-events: auto; }
+.circular-testimonials-slide[data-position="previous"] {
+  z-index: 1;
+  opacity: .82;
+  pointer-events: auto;
+  transform: translate(-78%, -13%) rotate(-7deg) rotateY(12deg) scale(.85);
+}
+.circular-testimonials-slide[data-position="next"] {
+  z-index: 1;
+  opacity: .82;
+  pointer-events: auto;
+  transform: translate(78%, -13%) rotate(7deg) rotateY(-12deg) scale(.85);
+}
+.circular-testimonials-controls { display: flex; justify-content: center; align-items: center; gap: .55rem; }
+.circular-testimonials-controls button {
+  min-width: 2.7rem;
+  min-height: 2.7rem;
+  padding: .35rem .7rem;
+  border: 1px solid #b69a72;
+  border-radius: 2rem;
+  background: #fcf8ee;
+  color: #68432f;
+  font: inherit;
+  cursor: pointer;
+}
+.circular-testimonials-controls button:is(:hover, :focus-visible) { background: #f0e2cc; }
+.circular-testimonials-controls .circular-testimonials-toggle { font-size: .85rem; }
+@media (max-width: 800px) {
+  .circular-testimonials-slide { width: min(78%, 24rem); }
+  .circular-testimonials-slide[data-position="previous"] { transform: translate(-56%, -11%) rotate(-7deg) scale(.84); }
+  .circular-testimonials-slide[data-position="next"] { transform: translate(56%, -11%) rotate(7deg) scale(.84); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .circular-testimonials-slide { transition: none; }
+}

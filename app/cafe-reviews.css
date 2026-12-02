@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap');
+
+.cafe-reviews {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(2.5rem, 5vw, 4.5rem) clamp(1.15rem, 5vw, 5rem) clamp(2.75rem, 5vw, 4.75rem);
+  color: #2c241e;
+  background: radial-gradient(ellipse at center, #faf7ee, #f8f3e8) center bottom / 100% calc(100% - var(--review-frame-inset)) no-repeat;
+}
+.cafe-reviews::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 12% max(7%, calc((100% - 65rem) / 2)) 9%;
+  background: url('/images/reviews-watercolor-wash.webp') center / 100% 100% no-repeat;
+  opacity: .73;
+  pointer-events: none;
+}
+.cafe-reviews::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: var(--review-frame-inset);
+  border: clamp(4px, .55vw, 8px) double #a39173;
+  opacity: .72;
+  pointer-events: none;
+}
+.review-corner {
+  position: absolute;
+  z-index: -1;
+  top: clamp(.5rem, 1vw, 1rem);
+  width: clamp(4rem, 16vw, 14rem);
+  color: #a08a69;
+  stroke: currentColor;
+  stroke-width: .95;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .66;
+  pointer-events: none;
+}
+.review-corner--left { left: clamp(.8rem, 1.8vw, 1.9rem); }
+.review-corner--right { right: clamp(.8rem, 1.8vw, 1.9rem); transform: scaleX(-1); }
+.review-corner-branch ellipse { fill: #a08a6915; }
+.review-corner-cup { stroke-width: 1.12; }
+.cafe-reviews h2 {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto clamp(1.5rem, 3vw, 2.4rem);
+  padding: 0 .45rem .8rem;
+  border-bottom: 1px solid #a48e62;
+  font-size: clamp(2.15rem, 3.8vw, 3.25rem);
+  letter-spacing: -.035em;
+  text-align: center;
+}
+.review-postcard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, .85fr);
+  min-height: 12.5rem;
+  padding: 1.15rem 1rem;
+  border: 1px solid #e6decb;
+  background: linear-gradient(145deg, #fcf8ee, #f3eddf);
+  box-shadow: 0 .3rem .6rem #36291c42, 0 .12rem .25rem #36291c24;
+}
+.review-message { align-self: center; padding-inline-end: .6rem; font: 600 clamp(1.05rem, 1.5vw, 1.4rem)/1.07 Caveat, cursive; }
+.review-message h3 { margin: 0 0 .35rem; font: 700 1.27em/1 Caveat, cursive; }
+.review-postage { position: relative; display: grid; align-content: space-between; justify-items: end; padding-inline-start: .65rem; border-inline-start: 1px solid #b5aa95; }
+.review-postmark { position: absolute; top: .65rem; right: 2rem; width: clamp(2rem, 4.5vw, 3.7rem); stroke: #655948; stroke-width: 1; }
+.review-stamp {
+  width: clamp(2.1rem, 4.2vw, 3.15rem);
+  padding: .3rem;
+  border: 3px dotted #f8f2e5;
+  background: #99a086;
+  color: #392e23;
+}
+.review-stamp--brush { background: #c5a26c; }
+.review-stamp--door { background: #bb8166; }
+.review-stamp svg { display: block; width: 100%; stroke: currentColor; stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.review-address-lines { width: 100%; height: 4.3rem; background: repeating-linear-gradient(to bottom, transparent 0 calc(25% - 1px), #b5aa95 calc(25% - 1px) 25%); }
+.review-source { margin: 1.15rem auto 0; text-align: center; }
+.review-source a {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .48rem .9rem;
+  border: 1px solid #b69a72;
+  border-radius: 2rem;
+  background: #fcf8ee;
+  color: #68432f;
+  font-size: .9rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.review-source a:is(:hover, :focus-visible) { background: #f0e2cc; color: #523322; }
+.review-source span { font-size: 1.1em; }
+.review-hours { text-underline-offset: .18em; }
+.review-visit {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 50rem);
+  margin: clamp(1.6rem, 3.4vw, 2.75rem) auto 0;
+  overflow: hidden;
+  border: 1px solid #e6ddcb;
+  border-radius: 1.3rem;
+  background: #fbf7ed;
+  box-shadow: 0 .35rem .7rem #36291c40;
+}
+.review-visit-copy { display: grid; align-content: center; justify-items: center; gap: .45rem; padding: 1.45rem 1rem; text-align: center; font-family: var(--serif); }
+.review-visit-copy h3 { margin: 0; font-size: clamp(1.35rem, 2.25vw, 2rem); line-height: 1.1; }
+.review-visit-copy address { font-size: clamp(1rem, 1.5vw, 1.2rem); font-style: normal; }
+.review-hours { font-size: .9rem; }
+.review-reservation { margin-top: .25rem; padding: .45rem 1.2rem; border-radius: 2rem; background: #aa6042; color: #fffaf0; text-decoration: none; }
+@media (max-width: 800px) {
+  .review-message { font-size: 1.35rem; }
+}
+@media (max-width: 560px) {
+  .review-corner { width: 3.75rem; opacity: .43; }
+  .cafe-reviews::before { inset-inline: 5%; opacity: .55; }
+  .review-visit { grid-template-columns: 1fr; max-width: 27rem; }
+  .review-visit { --map-height: 10rem; --map-expanded-height: 15rem; }
+}

@@ -1,0 +1,57 @@
+.bistro-menu {
+  background: linear-gradient(#fffdf5b0, #fffdf5b0), #faf6eb url('/images/hero-paper.webp') center / cover;
+  color: #30241b;
+  padding: clamp(2.25rem, 5vw, 4.75rem) clamp(1rem, 4vw, 4rem) clamp(3rem, 6vw, 6rem);
+  scroll-margin-top: 1rem;
+}
+.bistro-menu-inner { max-width: 1320px; margin-inline: auto; }
+.bistro-menu-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; margin-bottom: 1.75rem; }
+.bistro-menu-bar h2 { margin: 0; font-size: clamp(1.75rem, 3vw, 2.6rem); letter-spacing: -.045em; }
+.bistro-categories { display: flex; gap: .35rem; flex-wrap: wrap; }
+.bistro-categories button, .bistro-menu-thumbnails button, .bistro-menu-arrow, .bistro-menu-dots button {
+  cursor: pointer; font: inherit; color: inherit; border: 0; background: transparent;
+}
+.bistro-categories button { min-height: 40px; padding: .35rem .8rem; border-radius: 99px; font-size: .9rem; }
+.bistro-categories button:hover, .bistro-categories button[aria-pressed='true'] { background: #ecddc2; color: #6c4834; }
+.bistro-menu-display { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: center; }
+.bistro-menu-visual { display: grid; position: relative; place-items: center; aspect-ratio: 1.09; padding-inline-start: 8%; }
+.bistro-menu-orbit { position: absolute; inset: 0 -1% 0 9%; width: 90%; height: 100%; overflow: visible; opacity: .85; }
+.bistro-menu-plate, .bistro-menu-thumb { position: relative; display: grid; place-items: center; overflow: hidden; border-radius: 50%; background: #f8f3e7; }
+.bistro-menu-plate { width: 70%; aspect-ratio: 1; border: clamp(5px, 1vw, 14px) solid #fffdf6; box-shadow: 0 12px 30px #63442438, inset 0 0 12px #9b7c5530; }
+.bistro-menu-plate img, .bistro-menu-thumb img { object-fit: cover; }
+.bistro-photo-placeholder { display: grid; place-items: center; width: 100%; height: 100%; background: #e9ddc2; color: #74583e; font: 600 1em var(--serif); }
+.bistro-menu-progress { position: absolute; left: 0; top: 50%; transform: translateY(-50%); z-index: 1; display: grid; justify-items: center; gap: .35rem; font: 500 .9rem var(--serif); }
+.bistro-menu-progress strong { color: #944a31; }
+.bistro-menu-dots { display: grid; }
+.bistro-menu-dots button { display: grid; place-items: center; width: 28px; height: 22px; padding: 0; border-radius: 50%; }
+.bistro-menu-dots button::after { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #b6a484; }
+.bistro-menu-dots button:is([aria-pressed='true'], :hover)::after { background: #ac6040; box-shadow: 0 0 0 3px #ac604025; }
+.bistro-menu-category { margin: 0 0 .65rem; color: #685141; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; font-size: .9rem; }
+.bistro-menu-item { min-height: 14rem; }
+.bistro-menu-item-heading { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: .65rem 1rem; }
+.bistro-menu-item-heading h3 { flex: 1 1 10rem; min-width: 0; margin: 0; font: 700 clamp(2.25rem, 4.1vw, 4.3rem)/1.04 var(--serif); letter-spacing: -.045em; overflow-wrap: anywhere; }
+.bistro-menu-price { display: inline-block; white-space: nowrap; padding: .4rem .85rem; border-radius: 99px; background: #a85536; color: #fffaf0; box-shadow: 0 4px 9px #6f42252b; font-weight: 650; }
+.bistro-menu-description { margin: .9rem 0 .65rem; font-size: clamp(1rem, 1.3vw, 1.16rem); }
+.bistro-menu-ingredients { display: inline-block; margin: .35rem 0 1rem; background: #eee1c9; padding: .37rem .75rem; border-radius: .85rem; font-size: .92rem; }
+.bistro-menu-strip { display: flex; align-items: center; gap: .45rem; margin-top: 1.25rem; }
+.bistro-menu-thumbnails { flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.28rem, 1vw, 1rem); }
+.bistro-menu-thumbnails button { min-width: 0; display: grid; justify-items: center; gap: .4rem; padding: .2rem 0; font-size: clamp(.74rem, 1.25vw, .9rem); font-weight: 600; white-space: nowrap; }
+.bistro-menu-thumb { width: 100%; max-width: 88px; aspect-ratio: 1; border: 2px solid #fffdf6; box-shadow: 0 3px 7px #58422832; }
+.bistro-menu-thumbnails button:is(:hover, [aria-pressed='true']) .bistro-menu-thumb { border-color: #a85536; }
+.bistro-menu-arrow { width: 32px; height: 44px; flex: none; padding: 0; border-radius: 99px; font-size: 2rem; line-height: 1; }
+.bistro-menu-arrow:hover { background: #ecddc2; }
+.bistro-menu-arrow:disabled { opacity: .45; cursor: default; }
+.bistro-menu-source { display: inline-block; margin-top: 1rem; color: #624a37; text-underline-offset: .2em; font-size: .85rem; }
+.bistro-menu button:focus-visible { outline: 2px solid #a85536; outline-offset: 2px; }
+@media (max-width: 850px) {
+  .bistro-menu-display { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
+  .bistro-menu-visual { width: min(100%, 32rem); margin-inline: auto; }
+  .bistro-menu-detail { width: min(100%, 36rem); margin-inline: auto; }
+  .bistro-menu-item { min-height: auto; }
+}
+@media (max-width: 520px) {
+  .bistro-menu-progress { gap: .15rem; }
+  .bistro-menu-dots button { width: 24px; height: 16px; }
+  .bistro-menu-dots button::after { width: 7px; height: 7px; }
+  .bistro-menu-plate { width: 71%; }
+}

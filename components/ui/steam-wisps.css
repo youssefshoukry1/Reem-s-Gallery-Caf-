@@ -1,0 +1,29 @@
+:where(.steam-cta) { position: relative; }
+a.steam-cta:is(:hover, :focus-visible) { background: #d4b77d; color: #2d231a; }
+.steam-cta-arrow { display: inline-block; }
+.steam-cta-wisps {
+  position: absolute;
+  inset: auto auto calc(100% - 5px) 50%;
+  translate: -50% 0;
+  width: 3rem;
+  pointer-events: none;
+  stroke: #9c7854;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  opacity: 0;
+}
+.steam-cta:is(:hover, :focus-visible) .steam-cta-wisps { opacity: .48; }
+@media (prefers-reduced-motion: no-preference) {
+  :where(.steam-cta) { transition: background-color .2s ease, color .2s ease; }
+  .steam-cta-arrow { transition: transform .2s ease; }
+  .steam-cta:is(:hover, :focus-visible) .steam-cta-arrow { transform: translateY(-3px); }
+  .steam-cta-wisps path { opacity: 0; animation: 1.7s ease-out infinite; }
+  .steam-cta:is(:hover, :focus-visible) .steam-cta-wisps path { animation-name: steam-cta-rise; }
+  .steam-cta-wisps path:nth-child(2) { animation-delay: .18s; }
+  .steam-cta-wisps path:nth-child(3) { animation-delay: .36s; }
+  @keyframes steam-cta-rise {
+    from { opacity: 0; transform: translateY(5px); }
+    30% { opacity: 1; }
+    to { opacity: 0; transform: translateY(-7px); }
+  }
+}

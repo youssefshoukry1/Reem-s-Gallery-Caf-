@@ -1,0 +1,397 @@
+[
+  {
+    "name": "Salate",
+    "items": [
+      {
+        "id": "2ba4eadd1e33e417d7234171",
+        "name": "Halloumi-Salat",
+        "price": 1450,
+        "deposit": 0,
+        "image": "/images/menu/2ba4eadd1e33e417d7234171.webp",
+        "description": "Gegrillter Halloumi auf gemischtem Salat mit Honig-Senf-Dressing, Sonnenblumenkernen und Brot.",
+        "ingredients": "Halloumi, Tomaten, Gurken, Salat, Sonnenblumenkerne"
+      },
+      {
+        "id": "51535c13270dab300505b390",
+        "name": "Ziegenkäse-Salat",
+        "price": 1550,
+        "deposit": 0,
+        "image": "/images/menu/51535c13270dab300505b390.webp",
+        "description": "Gemischter Salat mit Ziegenkäse, saftigen Tomaten und knackigen Walnüssen. Honig bringt eine milde Süße, dazu gibt es Brot.",
+        "ingredients": "Ziegenkäse, Honig, Walnüsse, Tomaten, Blattsalat, Olivenöl, Balsamico, Brot"
+      },
+      {
+        "id": "60378a7e5222d2666a1fb7bb",
+        "name": "Caesar-Salat",
+        "price": 1650,
+        "deposit": 0,
+        "image": "/images/menu/60378a7e5222d2666a1fb7bb.webp",
+        "description": "Romanasalat mit gegrilltem Hähnchen, Parmesan und Croutons.",
+        "ingredients": "Hähnchen, Romanasalat, Tomaten, Parmesan, Caesar-Dressing"
+      },
+      {
+        "id": "abfbd3a7b0ad39a1fbe24078",
+        "name": "Gemischter Salat",
+        "price": 850,
+        "deposit": 0,
+        "image": "/images/menu/abfbd3a7b0ad39a1fbe24078.webp",
+        "description": "Knackige Gurken, Tomaten und Blattsalat mit Olivenöl und Balsamico. Dazu gibt es Brot.",
+        "ingredients": "Tomaten, Gurken, Blattsalat, Balsamico, Olivenöl, Brot"
+      },
+      {
+        "id": "d52b7dd1c6061c0fd8e77b5c",
+        "name": "Burrata-Salat",
+        "price": 1350,
+        "deposit": 0,
+        "image": "/images/menu/d52b7dd1c6061c0fd8e77b5c.webp",
+        "description": "Cremige Burrata mit Tomaten, Oliven und gemischtem Salat. Olivenöl und Balsamico runden den Salat ab, dazu gibt es Brot.",
+        "ingredients": "Burrata, Tomaten, Blattsalat, Oliven, Olivenöl, Balsamico, Brot"
+      },
+      {
+        "id": "eb9c1a51228c069d22267d6d",
+        "name": "Avocado-Salat",
+        "price": 1150,
+        "deposit": 0,
+        "image": "/images/menu/eb9c1a51228c069d22267d6d.webp",
+        "description": "Gemischter Salat mit Avocado und frischem Gemüse. Dazu gibt es Brot.",
+        "ingredients": "Avocado, Tomaten, Gurken, Balsamico, Olivenöl"
+      }
+    ]
+  },
+  {
+    "name": "Panini",
+    "items": [
+      {
+        "id": "17d1f3024fd795e9c4def938",
+        "name": "Salami-Käse-Panini",
+        "price": 850,
+        "deposit": 0,
+        "image": "/images/menu/17d1f3024fd795e9c4def938.webp",
+        "description": "Herzhaftes Panini mit Salami, Gouda und Remoulade. Rucola und Tomaten bringen Frische dazu.",
+        "ingredients": "Salami aus Rind- und Geflügelfleisch, Gouda, Tomaten, Rucola, Remoulade"
+      },
+      {
+        "id": "2a5aea92ec36f9c45b8c4ec9",
+        "name": "Pesto-Panini",
+        "price": 850,
+        "deposit": 0,
+        "image": "/images/menu/2a5aea92ec36f9c45b8c4ec9.webp",
+        "description": "Panini mit Mozzarella, Tomaten und Rucola.",
+        "ingredients": "Pesto, Rucola, Mozzarella, Tomaten"
+      },
+      {
+        "id": "86bdf282d03d4a4a20e3e7cb",
+        "name": "Oliven-Panini",
+        "price": 750,
+        "deposit": 0,
+        "image": "/images/menu/86bdf282d03d4a4a20e3e7cb.webp",
+        "description": "Olivenpaste gibt dem Panini seinen kräftigen Geschmack. Dazu kommen saftige Tomaten und leicht pfeffriger Rucola.",
+        "ingredients": "Olivenpaste, Rucola, Tomaten"
+      },
+      {
+        "id": "de0b3770339ced3b3123acd4",
+        "name": "Zaatar-Panini",
+        "price": 750,
+        "deposit": 0,
+        "image": "/images/menu/de0b3770339ced3b3123acd4.webp",
+        "description": "Aromatische Thymian-Gewürzmischung und Olivenöl treffen auf Tomaten und Rucola.",
+        "ingredients": "Zaatar-Thymianmischung, Olivenöl, Tomaten, Rucola"
+      }
+    ]
+  },
+  {
+    "name": "Toast",
+    "items": [
+      {
+        "id": "31bf0d54d181b05eddb8bd78",
+        "name": "Oliven-Toast",
+        "price": 650,
+        "deposit": 0,
+        "image": "/images/menu/31bf0d54d181b05eddb8bd78.webp",
+        "description": "Knuspriger Toast mit würziger Olivenpaste, frischen Tomaten und Rucola.",
+        "ingredients": "Olivenpaste, Rucola, Tomaten"
+      },
+      {
+        "id": "49de5427b485e56425884eaa",
+        "name": "Käse-Toast",
+        "price": 750,
+        "deposit": 0,
+        "image": "/images/menu/49de5427b485e56425884eaa.webp",
+        "description": "Geröstetes Brot mit weichem Mozzarella, würzigem Pesto und saftigen Tomaten.",
+        "ingredients": "Pesto, Mozzarella, Tomaten"
+      },
+      {
+        "id": "840bae090398566c7d1c9a53",
+        "name": "Salami-Käse-Toast",
+        "price": 750,
+        "deposit": 0,
+        "image": "/images/menu/840bae090398566c7d1c9a53.webp",
+        "description": "Herzhafter Toast mit Salami, Käse und Remoulade. Salat bringt etwas Frische dazu.",
+        "ingredients": "Salami aus Rind- und Geflügelfleisch, Käse, Salat, Remoulade"
+      },
+      {
+        "id": "cd8a9d25fd713da45670b0ba",
+        "name": "Zaatar-Toast",
+        "price": 650,
+        "deposit": 0,
+        "image": "/images/menu/cd8a9d25fd713da45670b0ba.webp",
+        "description": "Geröstetes Brot mit einer würzigen Thymianmischung, Olivenöl, Tomaten und Rucola.",
+        "ingredients": "Zaatar-Thymianmischung, Olivenöl, Tomaten, Rucola"
+      }
+    ]
+  },
+  {
+    "name": "Kuchen & Desserts",
+    "items": [
+      {
+        "id": "562d15927865b1a52ee22f24",
+        "name": "Obsttorte",
+        "price": 600,
+        "deposit": 0,
+        "image": "/images/menu/562d15927865b1a52ee22f24.webp",
+        "description": "Saftige Früchte auf leichter Creme und einem mürben Boden.",
+        "ingredients": "Obst, Creme, Mürbeteig"
+      },
+      {
+        "id": "65ef1b23a54b75a3b5731a95",
+        "name": "Veganer Kuchen",
+        "price": 550,
+        "deposit": 0,
+        "image": "/images/menu/65ef1b23a54b75a3b5731a95.webp",
+        "description": "Ein Stück veganer Kuchen zum Kaffee. Welche Sorte heute angeboten wird, erfahren Sie vor Ort.",
+        "ingredients": ""
+      },
+      {
+        "id": "8f51c5cc7e59030505ec124e",
+        "name": "Karottenkuchen",
+        "price": 550,
+        "deposit": 0,
+        "image": "/images/menu/8f51c5cc7e59030505ec124e.webp",
+        "description": "Saftiger Kuchen mit milder Karottensüße, Nüssen und feiner Zimtnote.",
+        "ingredients": "Karotten, Nüsse, Zimt"
+      },
+      {
+        "id": "b08852717c792072bc33b372",
+        "name": "Pastel de Nata",
+        "price": 350,
+        "deposit": 0,
+        "image": "/images/menu/b08852717c792072bc33b372.webp",
+        "description": "Portugiesisches Blätterteiggebäck mit Vanillecreme.",
+        "ingredients": "Blätterteig, Vanillecreme"
+      },
+      {
+        "id": "e8d4f7212dc74726d3a843fe",
+        "name": "Glutenfreier Kuchen",
+        "price": 550,
+        "deposit": 0,
+        "image": "/images/menu/e8d4f7212dc74726d3a843fe.webp",
+        "description": "Ein Stück glutenfreier Kuchen. Fragen Sie vor Ort nach der aktuellen Sorte und ihren Zutaten.",
+        "ingredients": ""
+      }
+    ]
+  },
+  {
+    "name": "Croissants",
+    "items": [
+      {
+        "id": "0d0201e953418b1051ddfd7d",
+        "name": "Lotus-Creme-Croissant",
+        "price": 550,
+        "deposit": 0,
+        "image": "/images/menu/0d0201e953418b1051ddfd7d.webp",
+        "description": "Blättriges Croissant mit süßer Lotus-Creme und feiner Karamellnote.",
+        "ingredients": "Croissant, Lotus-Creme"
+      },
+      {
+        "id": "6b8672557f2209fc1a053d8c",
+        "name": "Butter-Croissant Natur",
+        "price": 250,
+        "deposit": 0,
+        "image": "/images/menu/6b8672557f2209fc1a053d8c.webp",
+        "description": "Klassisches Croissant mit goldbraunen, zarten Teigschichten und feinem Butteraroma.",
+        "ingredients": "Blätterteig mit Butter"
+      },
+      {
+        "id": "9f0163212230a9f644f927c6",
+        "name": "Nutella-Croissant",
+        "price": 550,
+        "deposit": 0,
+        "image": "/images/menu/9f0163212230a9f644f927c6.webp",
+        "description": "Croissant mit Haselnuss-Kakao-Füllung.",
+        "ingredients": "Croissant, Nutella"
+      },
+      {
+        "id": "b3d4e953bfe687002f27281a",
+        "name": "Sizilianische Pistaziencreme-Croissant",
+        "price": 550,
+        "deposit": 0,
+        "image": "/images/menu/b3d4e953bfe687002f27281a.webp",
+        "description": "Goldbraunes Croissant mit süßer, nussiger Pistaziencreme aus Sizilien.",
+        "ingredients": "Croissant, Pistaziencreme"
+      },
+      {
+        "id": "ed0bef9bbcf1396d1096f48d",
+        "name": "Butter-Croissant Vegan",
+        "price": 250,
+        "deposit": 0,
+        "image": "/images/menu/ed0bef9bbcf1396d1096f48d.webp",
+        "description": "Veganes Croissant mit blättrigen Teigschichten, pur oder zum Kaffee.",
+        "ingredients": ""
+      }
+    ]
+  },
+  {
+    "name": "Extras",
+    "items": [
+      {
+        "id": "489d5d1dd3074018d0bf2351",
+        "name": "Honig",
+        "price": 150,
+        "deposit": 0,
+        "image": "/images/menu/489d5d1dd3074018d0bf2351.webp",
+        "description": "Eine Portion Honig zum Süßen oder als Beilage.",
+        "ingredients": "Honig"
+      },
+      {
+        "id": "93cc2e8f7d4161696cd973d8",
+        "name": "Avocado",
+        "price": 300,
+        "deposit": 0,
+        "image": "/images/menu/93cc2e8f7d4161696cd973d8.webp",
+        "description": "Eine Portion Avocado als cremige Ergänzung zum Gericht.",
+        "ingredients": "Avocado"
+      },
+      {
+        "id": "d79b1ffbf8f0545afe44c5e1",
+        "name": "Banane",
+        "price": 250,
+        "deposit": 0,
+        "image": "/images/menu/d79b1ffbf8f0545afe44c5e1.webp",
+        "description": "Eine Portion Banane als fruchtige Beilage.",
+        "ingredients": "Banane"
+      }
+    ]
+  },
+  {
+    "name": "Getränke",
+    "items": [
+      {
+        "id": "2283da0e0bae91b4c6e1a8b8",
+        "name": "Fritz-Kola MischMasch 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/2283da0e0bae91b4c6e1a8b8.webp",
+        "description": "Koffeinhaltiges Cola-Orangen-Mischgetränk. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "27706033b245bfb3ae0e97e8",
+        "name": "Orangina Blutorange 0,25 l",
+        "price": 325,
+        "deposit": 15,
+        "image": "/images/menu/27706033b245bfb3ae0e97e8.webp",
+        "description": "Fruchtige Limonade mit Blutorangengeschmack. Flasche mit 0,25 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "3760031c29d82953597a17df",
+        "name": "Fritz-Limo Honigmelone 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/3760031c29d82953597a17df.webp",
+        "description": "Limonade mit mildem Honigmelonengeschmack. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "433077911418944761fd965c",
+        "name": "Fritz-Spritz Bio-Apfelschorle 0,33 l",
+        "price": 342,
+        "deposit": 8,
+        "image": "/images/menu/433077911418944761fd965c.webp",
+        "description": "Spritzige Bio-Apfelschorle. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "49154defae8b93641fed0ce3",
+        "name": "Fritz-Kola Superzero 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/49154defae8b93641fed0ce3.webp",
+        "description": "Zuckerfreie Cola mit Koffein. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "626f3cafbb67bde3d7db4eca",
+        "name": "Spreequell Naturell 0,33 l",
+        "price": 305,
+        "deposit": 15,
+        "image": "/images/menu/626f3cafbb67bde3d7db4eca.webp",
+        "description": "Stilles Mineralwasser. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "7b2ce26a1f6a1c2564ad96fa",
+        "name": "Fritz-Limo Zitrone 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/7b2ce26a1f6a1c2564ad96fa.webp",
+        "description": "Zitronenlimonade mit frischer Zitrusnote. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "8072bf31bf5cad6136ab73fb",
+        "name": "Fritz-Limo Orange 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/8072bf31bf5cad6136ab73fb.webp",
+        "description": "Orangenlimonade mit fruchtiger Zitrusnote. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "8ad4d75b92dafa5439e450b9",
+        "name": "Orangina Original 0,25 l",
+        "price": 325,
+        "deposit": 15,
+        "image": "/images/menu/8ad4d75b92dafa5439e450b9.webp",
+        "description": "Orangenlimonade mit Fruchtfleisch. Flasche mit 0,25 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "97d35d7c5367607c580054dd",
+        "name": "Fritz-Limo Ingwer-Limette 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/97d35d7c5367607c580054dd.webp",
+        "description": "Limonade mit würzigem Ingwer und frischer Limette. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "abfb8671bb315f6dda7f7482",
+        "name": "Fritz-Kola 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/abfb8671bb315f6dda7f7482.webp",
+        "description": "Koffeinhaltige Cola mit klassischem Cola-Geschmack. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "eb3b786aa7c5cebdd1c0deda",
+        "name": "Fritz-Spritz Bio-Rhabarberschorle 0,33 l",
+        "price": 352,
+        "deposit": 8,
+        "image": "/images/menu/eb3b786aa7c5cebdd1c0deda.webp",
+        "description": "Fruchtig-herbe Bio-Rhabarberschorle. Flasche mit 0,33 l.",
+        "ingredients": ""
+      },
+      {
+        "id": "ed8752f430adfeb808ac3716",
+        "name": "Spreequell Classic 0,25 l",
+        "price": 305,
+        "deposit": 15,
+        "image": "/images/menu/ed8752f430adfeb808ac3716.webp",
+        "description": "Mineralwasser mit Kohlensäure. Flasche mit 0,25 l.",
+        "ingredients": ""
+      }
+    ]
+  }
+]

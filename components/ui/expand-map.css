@@ -1,0 +1,54 @@
+.expand-map { display: flex; min-width: 0; flex-direction: column; background: #f4ecda; }
+.expand-map-trigger {
+  position: relative;
+  flex: 1;
+  display: block;
+  width: 100%;
+  min-height: var(--map-height, 13.25rem);
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: #dfceac;
+  color: #2c241e;
+  font: inherit;
+  cursor: pointer;
+  transition: min-height .5s cubic-bezier(.2, .75, .28, 1);
+}
+.expand-map[data-expanded="true"] .expand-map-trigger { min-height: var(--map-expanded-height, 19rem); }
+.expand-map-trigger:focus-visible { z-index: 1; outline: 2px solid #68432f; outline-offset: -5px; }
+.expand-map-art { position: absolute; inset: 0; }
+.expand-map-art svg { display: block; width: 100%; height: 100%; }
+.expand-map[data-expanded="true"] .expand-map-art { display: grid; align-items: center; }
+.expand-map[data-expanded="true"] .expand-map-art svg { height: auto; aspect-ratio: 7 / 4; }
+.expand-map-labels { visibility: hidden; }
+.expand-map[data-expanded="true"] .expand-map-overview { display: none; }
+.expand-map[data-expanded="true"] .expand-map-labels { visibility: visible; }
+.expand-map-toggle {
+  position: absolute;
+  right: .7rem;
+  bottom: .7rem;
+  border: 1px solid #b69a72;
+  border-radius: 2rem;
+  padding: .3rem .62rem;
+  background: #fcf8ee;
+  color: #68432f;
+  font-size: .74rem;
+  line-height: 1.3;
+}
+.expand-map-trigger:hover .expand-map-toggle { background: #f0e2cc; }
+.expand-map-details { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .4s ease, visibility 0s linear .4s; }
+.expand-map[data-expanded="true"] .expand-map-details { grid-template-rows: 1fr; visibility: visible; transition-delay: 0s; }
+.expand-map-details div { display: flex; min-height: 0; overflow: hidden; flex-wrap: wrap; justify-content: center; gap: .1rem .7rem; font-size: .83rem; }
+.expand-map-details span, .expand-map-details a { margin-block: .55rem; }
+.expand-map-details a { color: #68432f; font-weight: 700; }
+@media (prefers-reduced-motion: no-preference) {
+  .expand-map[data-expanded="true"] .expand-map-road { stroke-dasharray: 1; animation: expand-map-draw .85s .14s ease-out both; }
+  .expand-map[data-expanded="true"] .expand-map-road + .expand-map-road { animation-delay: .22s; }
+  .expand-map[data-expanded="true"] .expand-map-label { animation: expand-map-reveal .38s .38s ease-out both; }
+  .expand-map[data-expanded="true"] .expand-map-label:nth-child(even) { animation-delay: .52s; }
+}
+@keyframes expand-map-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes expand-map-reveal { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .expand-map-trigger, .expand-map-details { transition: none; }
+}
