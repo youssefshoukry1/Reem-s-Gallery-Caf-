@@ -79,8 +79,8 @@
   font: 700 clamp(2.1rem, 3.35vw, 3.15rem)/1.12 var(--serif);
   letter-spacing: -.035em;
 }
-.gallery-curator blockquote { margin: 1rem 0 0; font-size: clamp(.95rem, 1.35vw, 1.12rem); line-height: 1.45; }
-.gallery-curator cite { white-space: normal; }
+.gallery-intro { margin: 1rem 0 0; font-size: clamp(.95rem, 1.35vw, 1.12rem); line-height: 1.45; }
+.gallery-intro a { text-decoration: underline; text-underline-offset: .18em; }
 .gallery-cta {
   display: inline-block;
   max-width: 100%;
@@ -165,7 +165,7 @@
   .gallery-display { display: flex; flex-direction: column; align-items: stretch; width: min(90%, 30rem); }
   .gallery-curator { display: contents; }
   .gallery-curator h2 { order: -4; text-align: center; }
-  .gallery-curator blockquote { order: -3; margin-top: 0; text-align: center; }
+  .gallery-intro { order: -3; margin-top: 0; text-align: center; }
   .gallery-cta { order: -2; align-self: center; margin-top: 0; text-align: center; }
   .gallery-display > .gallery-artwork { order: -1; width: min(100%, 22rem); align-self: center; }
   .gallery-wall { margin-top: 0; }

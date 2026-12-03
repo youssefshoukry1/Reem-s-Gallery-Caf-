@@ -108,6 +108,7 @@
 .review-visit-copy { display: grid; align-content: center; justify-items: center; gap: .45rem; padding: 1.45rem 1rem; text-align: center; font-family: var(--serif); }
 .review-visit-copy h3 { margin: 0; font-size: clamp(1.35rem, 2.25vw, 2rem); line-height: 1.1; }
 .review-visit-copy address { font-size: clamp(1rem, 1.5vw, 1.2rem); font-style: normal; }
+.review-visit-copy p { max-width: 27ch; margin: 0; }
 .review-hours { font-size: .9rem; }
 .review-reservation { margin-top: .25rem; padding: .45rem 1.2rem; border-radius: 2rem; background: #aa6042; color: #fffaf0; text-decoration: none; }
 @media (max-width: 800px) {

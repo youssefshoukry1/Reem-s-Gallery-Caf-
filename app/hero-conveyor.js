@@ -44,7 +44,7 @@ export default function HeroConveyor() {
         ))}
       </div>
       <button className="hero-motion-control" type="button" onClick={() => setPaused(!paused)}>
-        {paused ? 'Play animation' : 'Pause animation'}
+        {paused ? 'Animation starten' : 'Animation pausieren'}
       </button>
     </div>
   )

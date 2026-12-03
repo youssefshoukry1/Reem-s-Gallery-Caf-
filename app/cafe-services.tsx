@@ -19,10 +19,10 @@ const icons = {
 }
 
 const services = [
-  { icon: 'cup', title: 'Genuss & Vielfalt', text: 'Frühstück, Brunch, Spezialitätenkaffee sowie Bio- und vegane Optionen.' },
+  { icon: 'cup', title: 'Frühstück, Kaffee & Kuchen', text: 'Frühstück, Brunch und Spezialitätenkaffee. Dazu gibt es Kuchen sowie Bio- und vegane Optionen.' },
   { icon: 'laptop', title: 'Arbeiten & Entspannen', text: 'Ruhige Atmosphäre, sonnige Außenplätze und kostenloses WLAN.' },
   { icon: 'dog', title: 'Für alle willkommen', text: 'Familienfreundlich mit Kinderstühlen. Hunde sind willkommen.' },
-  { icon: 'calendar', title: 'Service & Komfort', text: 'Tischreservierung, Take-away und kontaktlose Kartenzahlung.' },
+  { icon: 'calendar', title: 'Service & Komfort', text: 'Tischreservierung, Speisen zum Mitnehmen und kontaktlose Kartenzahlung.' },
 ] as const
 
 const amenities = [

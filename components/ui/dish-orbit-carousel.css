@@ -147,8 +147,6 @@
 .dsh-full-link { position: relative; display: inline-flex; align-items: center; gap: .35rem; padding: .42rem .93rem; border-radius: 999px; background: #a85c43; color: #fff; text-decoration: none; box-shadow: 0 4px 8px #82563c3b; font-size: .9rem; }
 .dsh-strip { width: min(100%, 29rem); margin-inline-start: auto; }
 .dsh-peek { position: relative; display: grid; justify-items: center; gap: .28rem; padding: 0 1rem .6rem; }
-.dsh-peek p { display: flex; align-items: center; gap: .55rem; font: 600 .9rem var(--dsh-serif); }
-.dsh-peek p::before, .dsh-peek p::after { content: ''; width: 2rem; border-top: 1px solid #b19268; }
 .dsh-peek-cards { display: flex; align-items: end; gap: .42rem; }
 .dsh-peek-cards a { display: block; width: clamp(2.9rem, 6vw, 5rem); padding: .22rem .22rem .35rem; background: #fffaf0; box-shadow: 0 3px 9px #6b4e3333; }
 .dsh-peek-cards a:first-child { transform: rotate(-6deg); }

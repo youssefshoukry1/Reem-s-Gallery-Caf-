@@ -10,8 +10,8 @@ const featured: Array<Omit<Dish, 'id' | 'image' | 'price' | 'description'> & { n
   { name: 'Halloumi-Salat', categories: [], rating: 4.9, title: 'Gegrillter', subtitle: 'Halloumi-Salat', accent: '#C5B388', description: 'Würziger Grillkäse trifft auf knackige Gurken, saftige Tomaten und Blattsalat. Sonnenblumenkerne sorgen für Biss, das Honig-Senf-Dressing schmeckt süß und leicht pikant. Dazu gibt es Brot.', ingredients: 'Halloumi, Tomaten, Gurken, Blattsalat, Sonnenblumenkerne, Honig-Senf-Dressing und Brot' },
   { name: 'Butter-Croissant Natur', categories: ['breakfast', 'pastry'], rating: 4.9, title: 'Ofenfrisches', subtitle: 'Butter-Croissant', accent: '#8B9A7E', description: 'Beim ersten Biss splittert die goldbraune Kruste, darunter bleiben die feinen Teigschichten weich und luftig. Das Butteraroma passt zu einem kräftigen Kaffee.', ingredients: 'Blätterteig mit Butter' },
   { name: 'Pesto-Panini', categories: ['breakfast'], rating: 4.9, title: 'Geröstetes', subtitle: 'Pesto-Panini', accent: '#C88A55', description: 'Das Brot wird beim Rösten außen knusprig, während der Mozzarella innen weich wird. Würziges Pesto, leicht pfeffriger Rucola und saftige Tomaten geben dem Panini seinen Geschmack.', ingredients: 'Pesto, Rucola, Mozzarella, Tomaten' },
-  { name: 'Obsttorte', categories: ['pastry'], rating: 4.9, title: 'Fruchtige', subtitle: 'Obsttorte', accent: '#C5B388', description: 'Saftige Früchte liegen auf einer leichten Creme. Darunter sorgt der mürbe Boden für einen feinen Biss und lässt den fruchtigen Geschmack im Vordergrund.', ingredients: 'Obst, Creme, Mürbeteig' },
-  { name: 'Karottenkuchen', categories: ['pastry'], rating: 4.9, title: 'Saftiger', subtitle: 'Karottenkuchen', accent: '#C88A55', description: 'Karotten machen den Teig saftig und bringen eine milde Süße mit. Nüsse geben dem Kuchen etwas Biss, und eine feine Zimtnote rundet den Geschmack ab.', ingredients: 'Karotten, Nüsse, Zimt' }
+  { name: 'Obsttorte', categories: ['coffee-and-cake', 'pastry'], rating: 4.9, title: 'Fruchtige', subtitle: 'Obsttorte', accent: '#C5B388', description: 'Saftige Früchte liegen auf einer leichten Creme. Darunter sorgt der mürbe Boden für einen feinen Biss und lässt den fruchtigen Geschmack im Vordergrund.', ingredients: 'Obst, Creme, Mürbeteig' },
+  { name: 'Karottenkuchen', categories: ['coffee-and-cake', 'pastry'], rating: 4.9, title: 'Saftiger', subtitle: 'Karottenkuchen', accent: '#C88A55', description: 'Karotten machen den Teig saftig und bringen eine milde Süße mit. Nüsse geben dem Kuchen etwas Biss, und eine feine Zimtnote rundet den Geschmack ab.', ingredients: 'Karotten, Nüsse, Zimt' }
 ]
 
 const dishes: Dish[] = featured.flatMap(({ name, ...details }) => {
@@ -28,7 +28,7 @@ const dishes: Dish[] = featured.flatMap(({ name, ...details }) => {
 dishes.push({
   id: 'cafe-latte-preview', title: 'Café', subtitle: 'Latte', image: '/images/stickers/latte.webp',
   price: 'Preis vor Ort', description: 'Espresso und warme Milch ergeben einen milden Kaffee mit weichem Geschmack. Aufgeschäumte Milch gibt dem Latte seine cremige Textur.', ingredients: 'Espresso, aufgeschäumte Milch',
-  categories: ['coffee', 'breakfast'], accent: '#8B9A7E'
+  categories: ['coffee-and-cake', 'coffee', 'breakfast'], accent: '#8B9A7E'
 })
 
 export default function BistroOrbitSection() {

@@ -53,14 +53,14 @@ export default function CafeFooter({ instagram, maps }: { instagram: string; map
           </nav>
 
           <div>
-            <h2>Besuch &amp; Zeiten</h2>
+            <h2>Besuch &amp; Öffnungszeiten</h2>
             <address>Klausenerplatz 21<br />14059 Berlin</address>
-            <p><a href={maps}>Öffnungszeiten ansehen ↗</a></p>
+            <p><a href={maps}>Öffnungszeiten auf Google Maps ↗</a></p>
             <p><a href="tel:+493065856474">Tel. 030 6585 6474</a></p>
           </div>
 
           <div>
-            <h2>News &amp; Einladungen</h2>
+            <h2>Ausstellungen &amp; Einladungen</h2>
             <p>Neuigkeiten zu Vernissagen, Ausstellungen und saisonalen Angeboten.</p>
             <a className="footer-news steam-cta" href={instagram}>Auf Instagram folgen <span className="steam-cta-arrow" aria-hidden="true">↗</span><SteamWisps /></a>
           </div>

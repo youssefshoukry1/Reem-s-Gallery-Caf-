@@ -16,14 +16,14 @@ function GalleryArtwork({ work, featured = false }: { work: typeof artworks[numb
         <Image src={`/images/gallery-maira-${work.image}.webp`} width={850} height={work.height} alt={work.title} />
       </div>
       <figcaption className="gallery-caption">
-        <strong>Maira Maravillosa</strong>
+        <strong>Maïra Maravillosa</strong>
         <span>{work.title}</span>
       </figcaption>
     </figure>
   )
 }
 
-export default function CafeGallery() {
+export default function CafeGallery({ instagram }: { instagram: string }) {
   const [featured, ...wallArtworks] = artworks
 
   return (
@@ -32,11 +32,9 @@ export default function CafeGallery() {
       <div className="gallery-display">
         <GalleryArtwork work={featured} featured />
         <div className="gallery-curator">
-          <h2 id="gallery-title">Kunst an unseren Wänden</h2>
-          <blockquote>
-            <p>Unsere kuratierte Sammlung wechselt saisonal, um aufstrebende Berliner Talente zu unterstützen. <cite>— Reem, Kuratorin</cite></p>
-          </blockquote>
-          <a className="gallery-cta steam-cta" href="https://www.mairamaravillosa.com/mairamaravillos/artworks/organicabstract">Weitere Kunstwerke entdecken<SteamWisps /></a>
+          <h2 id="gallery-title">In der Galerie</h2>
+          <p className="gallery-intro">Drei Werke von Maïra Maravillosa geben einen Einblick in unser Ausstellungsprogramm. Termine für Ausstellungen und Vernissagen gibt es <a href={instagram}>auf Instagram</a>.</p>
+          <a className="gallery-cta steam-cta" href="https://www.mairamaravillosa.com/mairamaravillos/artworks/organicabstract">Mehr von Maïra Maravillosa<SteamWisps /></a>
           <div className="gallery-wall" id="kunstwerke">
             {wallArtworks.map((work) => <GalleryArtwork key={work.image} work={work} />)}
           </div>

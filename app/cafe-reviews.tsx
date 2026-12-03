@@ -92,9 +92,10 @@ export default function CafeReviews({ maps }: { maps: string }) {
 
       <div className="review-visit" id="besuch">
         <div className="review-visit-copy">
-          <h3>Berlin-Charlottenburg</h3>
+          <h3>Besuch am Klausenerplatz</h3>
           <address>Klausenerplatz 21, 14059 Berlin</address>
-          <a className="review-hours" href={maps}>Öffnungszeiten ansehen</a>
+          <p>Nach einem Spaziergang am Schloss Charlottenburg auf einen Kaffee am Klausenerplatz.</p>
+          <a className="review-hours" href={maps}>Öffnungszeiten auf Google Maps</a>
           <a className="review-reservation steam-cta" href="tel:+493065856474">Tisch reservieren<SteamWisps /></a>
         </div>
         <LocationMap maps={maps} address="Klausenerplatz 21, 14059 Berlin">

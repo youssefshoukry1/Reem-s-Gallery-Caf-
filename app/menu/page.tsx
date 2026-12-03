@@ -5,7 +5,7 @@ import './menu-grid.css'
 
 export const metadata = {
   title: 'Speisekarte | Reem’s Gallery & Café',
-  description: 'Entdecken Sie die Speisekarte von Reem’s Gallery & Café in Berlin.'
+  description: 'Kaffee, Kuchen, Croissants, Panini und mehr bei Reem’s am Klausenerplatz in Berlin-Charlottenburg.'
 }
 
 export default function MenuPage() {
@@ -20,7 +20,7 @@ export default function MenuPage() {
         </div>
         <header className="menu-page-header">
           <h1>Unsere Speisekarte</h1>
-          <p>Hausgemacht &amp; Frisch · Berlin-Charlottenburg</p>
+          <p>Zum Nachmittagskaffee passt ein Stück Obsttorte oder Karottenkuchen. Wer es herzhaft mag, findet Panini, Toast und Salate.</p>
         </header>
         <MenuGrid />
         <a href="https://wolt.com/de/deu/berlin/restaurant/reems-gallery-bistro-caf">Onlineangebot und Preise auf Wolt</a>
