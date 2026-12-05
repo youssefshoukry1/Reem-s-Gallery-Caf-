@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 209 68 426" fill="none" stroke="#8b795d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 209)">
+    <ellipse cx="33" cy="17" rx="8" ry="13" transform="rotate(-24 33 17)"/>
+    <path d="M28 6c0 7 8 12 9 22"/>
+    <ellipse cx="19" cy="43" rx="10" ry="16" transform="rotate(-34 19 43)"/>
+    <path d="M10 31c0 10 14 15 17 24"/>
+    <ellipse cx="45" cy="44" rx="9" ry="14" transform="rotate(33 45 44)"/>
+    <path d="M52 32c-8 3-9 16-15 22"/>
+  </g>
+  <g transform="translate(0 289)">
+    <path d="M32 2c-14 12 14 15 0 30"/>
+    <ellipse cx="31" cy="41" rx="21" ry="5"/>
+    <path d="M10 41c1 18 10 26 21 26s19-11 21-26m0 5c17-5 15 12-5 12M6 67c13 8 37 9 53 0"/>
+  </g>
+  <g transform="translate(0 382)">
+    <defs>
+      <g id="side-leaf">
+        <path fill="#f2eddd" d="M0 0C10-6 27-5 39 0 27 5 10 6 0 0Z"/>
+        <path stroke-width=".55" d="M3 0Q17-1 35 0"/>
+      </g>
+      <g id="side-olive">
+        <path d="M0 0q11-3 14 4"/>
+        <ellipse fill="#f2eddd" cx="16" cy="12" rx="6" ry="8.5" transform="rotate(-15 16 12)"/>
+        <path stroke-width=".55" d="M14 7q-3 4 1 10"/>
+      </g>
+    </defs>
+    <path stroke-width="1.1" d="M31 249c0-51 8-92 7-140 0-38-4-70-2-108"/>
+    <use href="#side-leaf" transform="translate(36 46) rotate(-112) scale(.95)"/>
+    <use href="#side-leaf" transform="translate(37 58) rotate(-56) scale(.9)"/>
+    <use href="#side-olive" transform="translate(37 65) scale(-1 1)"/>
+    <use href="#side-leaf" transform="translate(38 117) rotate(-147) scale(.9)"/>
+    <use href="#side-leaf" transform="translate(38 104) rotate(-49) scale(.91)"/>
+    <use href="#side-olive" transform="translate(38 117)"/>
+    <use href="#side-leaf" transform="translate(36 160) rotate(-138) scale(.87)"/>
+    <use href="#side-leaf" transform="translate(35 178) rotate(-49) scale(.91)"/>
+    <use href="#side-olive" transform="translate(35 171) scale(-1 1)"/>
+    <use href="#side-leaf" transform="translate(33 222) rotate(-145) scale(.83)"/>
+    <use href="#side-leaf" transform="translate(33 220) rotate(-50) scale(.86)"/>
+  </g>
+</svg>

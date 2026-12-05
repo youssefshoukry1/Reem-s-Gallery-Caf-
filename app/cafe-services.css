@@ -57,11 +57,17 @@
 }
 .services-amenities li {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: center;
   align-content: start;
   gap: .25rem;
   font-size: clamp(.9rem, 1.3vw, 1.12rem);
   line-height: 1.2;
+}
+.services-amenities li span {
+  max-width: 100%;
+  hyphens: auto;
+  overflow-wrap: anywhere;
 }
 .services-amenities .service-icon { display: block; width: clamp(2.35rem, 3.5vw, 2.7rem); }
 @media (prefers-reduced-motion: no-preference) {
@@ -69,7 +75,10 @@
     animation: services-breeze 6s ease-in-out infinite;
   }
   .cafe-services::after { animation-delay: -3s; }
-  .services-grid .service-icon { transition: transform .3s ease, color .3s ease; }
+  .cafe-services .service-icon {
+    transform-style: preserve-3d;
+    transition: transform 1s cubic-bezier(.25, 0, .25, 1.2), color .3s ease;
+  }
 }
 @keyframes services-breeze {
   0%, 100% { rotate: -2deg; }
@@ -79,11 +88,16 @@
   .service-column:hover .service-icon { color: #c88a55; }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .service-column:hover .service-icon { transform: translateY(-4px); }
-  .services-amenities li:hover .service-icon { animation: services-icon-pulse .48s ease-in-out; }
+  .service-column:hover .service-icon,
+  .services-amenities li:hover .service-icon { transform: rotateY(360deg); }
 }
-@keyframes services-icon-pulse {
-  50% { transform: scale(1.08); }
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  .cafe-services .service-icon[data-spinning] {
+    animation: services-icon-spin 1s cubic-bezier(.25, 0, .25, 1.2);
+  }
+}
+@keyframes services-icon-spin {
+  to { transform: rotateY(360deg); }
 }
 @media (max-width: 850px) {
   .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1rem; }
@@ -94,5 +108,6 @@
   .cafe-services::before, .cafe-services::after { width: 23vw; }
   .services-grid li { padding-inline: .5rem; }
   .services-grid h3 { font-size: 1rem; }
+  .services-amenities { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .75rem; }
   .services-grid p, .services-amenities li { font-size: .9rem; }
 }

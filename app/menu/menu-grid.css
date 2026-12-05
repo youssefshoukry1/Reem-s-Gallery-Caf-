@@ -1,26 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
 .reems-full-menu {
   --menu-image-background: #f0e5ce;
+  position: relative;
+  isolation: isolate;
   min-height: 100vh;
-  background: linear-gradient(#fff 20.5rem, #eee3cb 20.5rem);
-  color: #181410;
-  padding: 1.55rem clamp(1rem, 5.9vw, 5.2rem) 2rem;
+  background: radial-gradient(ellipse at 50% 18rem, #f8f4e9, transparent 75%), #f2eddd;
+  color: #2d2017;
+  padding: 1.15rem clamp(1rem, 5.4vw, 5.2rem) 2rem;
 }
-.reems-full-menu-inner { max-width: 88rem; margin-inline: auto; }
+.menu-ornaments {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.menu-ornaments span {
+  position: absolute;
+  --menu-ornament-start: clamp(8rem, 9vw, 10.5rem);
+  inset: var(--menu-ornament-start) auto 0 0;
+  width: clamp(3.2rem, 5.4vw, 7rem);
+  background: url('/images/menu-side-ornaments.svg') center top / 100% auto repeat-y;
+  opacity: .74;
+}
+.menu-ornaments span:last-child { inset-inline: auto 0; transform: scaleX(-1); }
+.menu-ornaments span::before {
+  content: '';
+  position: absolute;
+  top: calc(-1 * var(--menu-ornament-start));
+  left: 0;
+  width: clamp(8rem, 15vw, 15rem);
+  aspect-ratio: 185 / 155;
+  background: url('/images/menu-olive-corner.svg') left top / contain no-repeat;
+}
+@media (max-width: 700px) {
+  .reems-full-menu { padding-inline: 1.4rem; }
+  .menu-ornaments span { --menu-ornament-start: 5rem; width: 1.35rem; opacity: .48; }
+  .menu-ornaments span::before { width: clamp(4.5rem, 17vw, 7rem); }
+}
+.reems-full-menu-inner { max-width: 80rem; margin-inline: auto; }
+.menu-page-header { text-align: center; }
+.menu-wordmark {
+  display: inline-block;
+  margin: 0 0 1.65rem;
+  color: #382416;
+  font: 400 clamp(2rem, 3.1vw, 2.5rem)/.92 'Great Vibes', 'Snell Roundhand', 'Segoe Script', cursive;
+}
+.menu-wordmark span {
+  display: block;
+  padding-inline-end: 1.1em;
+  text-align: end;
+  font: 400 .4em/1 Georgia, serif;
+}
 .menu-page-header h1 {
   margin: 0;
-  font: 500 clamp(2.4rem, 4vw, 3.2rem)/1.08 var(--serif);
+  font: 700 clamp(2.2rem, 4vw, 3rem)/1.08 var(--serif);
   letter-spacing: -.035em;
 }
 .menu-page-header p { margin: .4rem 0 0; font-size: clamp(1rem, 1.45vw, 1.25rem); }
-.reems-full-menu-inner > a { color: #815538; text-underline-offset: .25em; }
-.hero-buttons.menu-back { margin-block: 0 .9rem; }
+.hero-buttons.menu-back { justify-content: center; margin-block: 0 1.25rem; }
+.hero-buttons.menu-back a { background: #79472d; color: #fff9f0; font-size: .9rem; padding: .4rem 1rem; }
 .menu-grid-controls, .menu-grid-filters {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: .55rem;
 }
-.menu-grid-controls { justify-content: space-between; margin-block: 1.55rem; }
+.menu-grid-controls { justify-content: space-between; margin-block: 1.45rem 1.2rem; font-size: .9rem; }
 .menu-grid-filters button, .menu-grid-search input {
   border: 1px solid transparent;
   border-radius: 999px;
@@ -28,9 +75,14 @@
   font: inherit;
   color: inherit;
 }
-.menu-grid-filters button { background: #ede3cf; cursor: pointer; }
+.menu-grid-filters button {
+  background: #ede3cf;
+  border-color: #fff9ee;
+  box-shadow: 0 3px 6px #47331c24;
+  cursor: pointer;
+}
 .menu-grid-filters button[aria-pressed="true"] { background: #777a37; color: #fff; }
-.menu-grid-search { position: relative; width: min(100%, 14rem); }
+.menu-grid-search { position: relative; width: min(100%, 12.75rem); }
 .menu-grid-search input { width: 100%; padding-inline-end: 2.6rem; border-color: #d3d0c9; background: #fff; }
 .menu-grid-search input:not(:placeholder-shown) + svg { display: none; }
 .menu-grid-search svg {
@@ -42,10 +94,11 @@
   color: #6d685c;
   pointer-events: none;
 }
+.menu-grid-results { transform-origin: top left; }
 .menu-photo-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.4rem clamp(1rem, 1.8vw, 1.6rem);
+  gap: clamp(.75rem, 1.4vw, 1.2rem);
   padding: 0;
   margin: 0 0 2rem;
   list-style: none;
@@ -67,26 +120,57 @@
   box-shadow: 0 5px 12px #362a1b29;
   cursor: zoom-in;
 }
-.menu-item-button:is(:hover, :focus-visible) .menu-item-plus { color: #9e5738; }
+.menu-item-button:is(:hover, :focus-visible) .menu-item-plus { background: #79472d; }
 .menu-image-surface { display: block; width: 100%; background: var(--menu-image-background); }
-.menu-photo-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1700 / 956; object-fit: contain; }
+.menu-photo-grid img { display: block; width: 100%; height: auto; aspect-ratio: 2.15; object-fit: cover; }
+.menu-photo-grid img.menu-coffee-photo { aspect-ratio: 358 / 177; }
 .menu-item-summary {
   position: relative;
   display: grid;
-  align-content: end;
   flex: 1;
   width: 100%;
-  gap: .15rem;
-  padding: .75rem 2.5rem .85rem 1rem;
-  font-size: clamp(1rem, 1.55vw, 1.35rem);
+  gap: .2rem;
+  margin-top: -.85rem;
+  padding: .65rem .8rem .75rem;
+  border-radius: .95rem .95rem 0 0;
+  background: #fffefa;
   line-height: 1.2;
   overflow-wrap: anywhere;
 }
-.menu-item-summary small { font-size: .75em; color: #68523e; }
-.menu-item-plus { position: absolute; inset: auto .95rem .7rem auto; color: #6c6048; font-size: 1.7rem; font-weight: 400; }
+.menu-item-name { font: 700 clamp(1rem, 1.65vw, 1.4rem)/1.16 var(--serif); }
+.menu-item-preview {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  font-size: .8rem;
+  line-height: 1.25;
+}
+.menu-item-summary strong { align-self: end; margin-top: .35rem; font-size: clamp(.95rem, 1.55vw, 1.25rem); }
+.menu-item-summary strong, .menu-item-summary small { padding-inline-end: 2.1rem; }
+.menu-item-summary small { font-size: .75rem; color: #68523e; }
+.menu-item-plus {
+  position: absolute;
+  inset: auto .55rem .55rem auto;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #777a37;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
 @media (max-width: 900px) { .menu-photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 620px) { .menu-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+  .menu-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .menu-grid-search { width: 100%; }
+  .menu-grid-filters { gap: .35rem; }
+  .menu-grid-filters button { padding-inline: .65rem; }
+}
 .menu-item-dialog {
+  transform-origin: top left;
   width: min(46.5rem, calc(100% - 2rem));
   max-height: 90dvh;
   margin: auto;

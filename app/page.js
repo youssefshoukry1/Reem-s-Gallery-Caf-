@@ -2,6 +2,7 @@ import SteamWisps from '../components/ui/steam-wisps'
 import Image from 'next/image'
 import ArtisanOrnament from './artisan-ornament'
 import HeroConveyor from './hero-conveyor'
+import HeroNavigation from './hero-navigation'
 import BistroOrbitSection from './bistro-orbit-section'
 import CafeStory from './cafe-story'
 import CafeServices from './cafe-services'
@@ -23,13 +24,7 @@ export default function Home() {
               <span className="hero-ampersand" aria-hidden="true">&amp;</span>
               Café
             </a>
-            <nav aria-label="Hauptnavigation">
-              <a href="#oben" aria-current="page">Startseite</a>
-              <a href="#bistro">Speisekarte</a>
-              <a href="#ueber-uns">Über uns</a>
-              <a href="#galerie">Galerie</a>
-              <a href="tel:+493065856474">Reservieren</a>
-            </nav>
+            <HeroNavigation />
             <a className="hero-book steam-cta" href="tel:+493065856474">Tisch reservieren<SteamWisps /></a>
           </header>
           <div className="hero-stage">
