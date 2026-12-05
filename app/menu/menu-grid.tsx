@@ -232,7 +232,7 @@ export default function MenuGrid() {
                 <p><span className="menu-item-category">{selected.category}</span></p>
                 <section className="menu-item-ingredients">
                   <h3>Detaillierte Informationen</h3>
-                  <p><strong>Zutaten:</strong> {selected.ingredients || (selected.category === 'Getränke' ? 'Siehe Flaschenetikett.' : 'Bitte fragen Sie unser Team nach den Zutaten.')}</p>
+                  <p><strong>Zutaten:</strong> {selected.ingredients || (selected.category === 'Getränke' ? 'Siehe Flaschenetikett.' : 'Unser Team gibt gern Auskunft zu den Zutaten.')}</p>
                 </section>
                 {['Salate', 'Panini', 'Toast'].includes(selected.category) && (
                   <a className="menu-item-order" href="https://wolt.com/de/deu/berlin/restaurant/reems-gallery-bistro-caf">Über Wolt bestellen</a>

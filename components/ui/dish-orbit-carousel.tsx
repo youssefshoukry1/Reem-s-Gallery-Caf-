@@ -16,7 +16,7 @@ export type Dish = {
   ingredients: string
   accent: string
   rating?: number
-  categories: Array<'breakfast' | 'coffee' | 'pastry'>
+  categories: Array<'breakfast' | 'coffee' | 'pastry' | 'coffee-and-cake'>
 }
 
 type Props = {
@@ -27,6 +27,7 @@ type Props = {
 
 const filters = [
   { id: 'all', label: 'Alle' },
+  { id: 'coffee-and-cake', label: 'Kaffee & Kuchen' },
   { id: 'breakfast', label: 'Frühstück' },
   { id: 'coffee', label: 'Kaffee & Tee' },
   { id: 'pastry', label: 'Gebäck' }
@@ -357,7 +358,6 @@ function DishOrbitStage({ dishes: catalog, height, fontSrc }: Required<Props>) {
           </div>
         </div> : <p className="dsh-empty">Keine Einträge in dieser Kategorie.</p>}
         <div className="dsh-peek">
-          <p lang="en">peek-preview</p>
           <div className="dsh-peek-cards">
             <a href="#galerie" aria-label="Galerie"><Image src="/images/reems-postcard-art.webp" alt="" width={72} height={72} /></a>
             <a href="/menu" aria-label="Speisekarte"><Image src="/images/hero-croissant.webp" alt="" width={72} height={72} /></a>

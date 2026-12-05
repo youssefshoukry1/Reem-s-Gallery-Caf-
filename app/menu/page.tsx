@@ -5,7 +5,7 @@ import './menu-grid.css'
 
 export const metadata = {
   title: 'Speisekarte | Reem’s Gallery & Café',
-  description: 'Entdecken Sie die Speisekarte von Reem’s Gallery & Café in Berlin.'
+  description: 'Kaffee, Kuchen, Croissants, Panini und mehr bei Reem’s am Klausenerplatz in Berlin-Charlottenburg.'
 }
 
 export default function MenuPage() {
@@ -22,7 +22,7 @@ export default function MenuPage() {
         <header className="menu-page-header">
           <div className="menu-wordmark">Reem’s Gallery <span>&amp; Café</span></div>
           <h1>Unsere Speisekarte</h1>
-          <p>Hausgemacht &amp; Frisch · Berlin-Charlottenburg</p>
+          <p>Zum Nachmittagskaffee passt ein Stück Obsttorte oder Karottenkuchen. Wer es herzhaft mag, findet Panini, Toast und Salate.</p>
         </header>
         <MenuGrid />
       </div>

@@ -26,9 +26,9 @@ function StoryBranch({ className }: { className: string }) {
 }
 
 const features = [
-  { label: 'Hausgemacht & Frisch', image: 'rolling-pin-hd.webp' },
+  { label: 'Kuchen & Gebäck', image: 'rolling-pin-hd.webp' },
   { label: 'Spezialitätenkaffee', image: 'feature-2.webp' },
-  { label: 'Wechselnde Kunst', image: 'feature-3.webp' }
+  { label: 'Wechselnde Ausstellungen', image: 'feature-3.webp' }
 ]
 
 export default function CafeStory({ instagram }: { instagram: string }) {
@@ -51,8 +51,8 @@ export default function CafeStory({ instagram }: { instagram: string }) {
           <div className="story-visual">
           </div>
           <div className="story-copy">
-            <h2 id="cafe-story-title">Ein sonniger Start<br /> in den Tag</h2>
-            <p>Frisches Gebäck, Spezialitätenkaffee und wechselnde Kunst. Bei Reem’s teilen sich Café und Galerie einen Raum am Klausenerplatz in Berlin-Charlottenburg.</p>
+            <h2 id="cafe-story-title">Ein Café und eine Galerie im Kiez</h2>
+            <p>Reem verbindet am Klausenerplatz zwei Dinge, für die man sich gern Zeit nimmt: einen guten Kaffee und den Blick auf ein Kunstwerk. Wer zum Frühstück oder nachmittags auf ein Stück Kuchen vorbeikommt, kann dabei auch die Kunst an den Wänden entdecken.</p>
             <div className="story-card">
               <div className="story-features">
                 {features.map(({ label, image }, index) => {

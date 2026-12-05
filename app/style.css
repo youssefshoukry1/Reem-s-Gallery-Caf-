@@ -329,6 +329,12 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
 }
 .hero-kicker-ornament { display: block; width: 100%; max-width: 14.55rem; height: auto; margin: 0 auto .15rem; color: #807064; }
 .hero-content { top: 8%; }
+@media (min-width: 851px) and (max-width: 1020px) {
+  .hero-content { top: 6%; }
+  .hero-content h1 { font-size: 4.4cqw; }
+  .hero-content .hero-buttons { margin-top: .85rem; }
+  .hero-content .hero-buttons a { padding-inline: .8rem; }
+}
 .hero-ornaments::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 75% 46%, #fffaf0aa 21%, #dbab6e36 57%, transparent 75%); mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 85%, transparent); }
 .hero-photo-postcard, .hero-photo-seal {
   position: absolute;
@@ -371,8 +377,6 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='6'%3E%3Cpath d='M0 3Q3-1 6 3T12 3' fill='none' stroke='%23b49778'/%3E%3C/svg%3E") repeat-x;
   pointer-events: none;
 }
-.hero-peek > p { display: flex; align-items: center; gap: .6rem; font: 600 1rem var(--serif); }
-.hero-peek > p::before, .hero-peek > p::after { content: ''; width: 2rem; border-top: 1px solid #bc986c; }
 .hero-peek-cards { position: relative; display: flex; align-items: center; gap: .6rem; }
 .hero-peek-cards a { display: block; width: clamp(4rem, 8vw, 6.4rem); padding: .3rem .3rem .6rem; background: #fffaf0; box-shadow: 0 4px 12px #6b4e3331; }
 .hero-peek-cards a:first-child { transform: rotate(-7deg); }
