@@ -26,7 +26,6 @@ function MenuItemImage({ item, detail = false }: { item: (typeof items)[number];
   const coffee = item.image.startsWith('/images/menu-coffee/')
   return (
     <Image
-      className={coffee ? 'menu-coffee-photo' : undefined}
       src={hdImage(item.image)}
       alt={detail ? item.name : ''}
       width={coffee ? 358 : 1700}

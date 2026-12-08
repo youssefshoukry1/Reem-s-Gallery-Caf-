@@ -1,7 +1,7 @@
 'use client'
 
 import { gsap } from 'gsap'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import CafeDividerWaves from './cafe-divider-waves'
 import './cafe-services.css'
 
@@ -19,14 +19,12 @@ const services = [
   { icon: 'calendar', title: 'Service & Komfort', text: 'Tischreservierung, Speisen zum Mitnehmen und kontaktlose Kartenzahlung.' },
 ] as const
 
-const amenities = ['Kostenloses WLAN', 'Hunde willkommen', 'Vegan & Bio', 'Außenbereich', 'Kinderfreundlich', 'NFC & Karte']
 
 function ServiceIcon({ name, large = false }: { name: keyof typeof icons; large?: boolean }) {
   return <svg className="service-icon" viewBox={large ? "-9 8 195 195" : "0 0 27 26"} fill="none" stroke="currentColor" strokeWidth={large ? 3.25 : .95} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={icons[name]} pathLength={1} /></svg>
 }
 
 export default function CafeServices() {
-  const [amenitiesPaused, setAmenitiesPaused] = useState(false)
 
   const grid = useRef<HTMLUListElement>(null)
 
@@ -101,20 +99,6 @@ export default function CafeServices() {
             </li>
           ))}
         </ul>
-        <div className="services-amenities" data-paused={amenitiesPaused}>
-          <div className="amenities-viewport">
-            <div className="amenities-track">
-              {[false, true].map(duplicate => (
-                <ul className="amenities-list" key={String(duplicate)} aria-hidden={duplicate || undefined}>
-                  {amenities.map(label => <li key={label}>{label}<span aria-hidden="true">•</span></li>)}
-                </ul>
-              ))}
-            </div>
-          </div>
-          <button type="button" className="amenities-toggle" aria-pressed={amenitiesPaused} aria-label="Laufschrift pausieren" onClick={() => setAmenitiesPaused(value => !value)}>
-            <span aria-hidden="true">{amenitiesPaused ? '▶' : 'Ⅱ'}</span>
-          </button>
-        </div>
       </div>
     </section>
   )

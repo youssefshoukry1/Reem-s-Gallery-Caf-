@@ -1,6 +1,7 @@
 ﻿.cafe-gallery {
   position: relative;
   isolation: isolate;
+  overflow-x: clip;
   color: #281e14;
 }
 .cafe-gallery::before {
