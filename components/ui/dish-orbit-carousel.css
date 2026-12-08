@@ -159,7 +159,9 @@
   .dsh-canvas { grid-template-columns: auto minmax(0, 1fr); }
   .dsh-visual { width: min(100%, 26rem); }
   .dsh-copy .dsh-title, .dsh-copy .dsh-price { grid-column: 1 / -1; grid-row: auto; }
-  .dsh-strip { margin-inline: auto; }
+  .dsh-detail { display: flex; flex-direction: column; align-items: flex-start; }
+  .dsh-copy-stack { width: 100%; }
+  .dsh-strip { order: -1; margin: 0 auto 1.25rem; }
   .dsh-peek { padding-bottom: 1.3rem; }
 }
 

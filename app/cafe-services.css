@@ -31,7 +31,7 @@
 .services-heading { text-align: center; margin-inline: auto; max-width: 39rem; }
 .services-heading h2 { margin: 0; padding-bottom: .7rem; border-bottom: 1px solid #a48e62; font-size: clamp(2.25rem, 4vw, 3.6rem); line-height: 1.08; letter-spacing: -.04em; }
 .services-heading p { margin: .7rem 0 0; font-size: clamp(1rem, 1.5vw, 1.3rem); }
-.services-grid, .services-amenities { padding: 0; list-style: none; display: grid; text-align: center; }
+.services-grid { padding: 0; list-style: none; display: grid; text-align: center; }
 .services-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: clamp(1.25rem, 2.3vw, 2rem) 0; }
 .service-column { position: relative; padding: .8rem clamp(.65rem, 1.3vw, 1.25rem); }
 .service-separator {
@@ -46,30 +46,49 @@
 .services-grid h3 { margin: 0 0 .45rem; font-size: clamp(1.1rem, 1.68vw, 1.48rem); line-height: 1.2; }
 .services-grid p { margin: 0 auto; max-width: 25ch; font-size: clamp(1rem, 1.35vw, 1.22rem); line-height: 1.35; }
 .services-amenities {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: .5rem;
+  display: flex;
+  align-items: center;
   width: min(100%, 68rem);
-  margin: 0 auto;
-  padding: .95rem clamp(1rem, 4vw, 3.75rem);
-  border-radius: 4rem;
+  margin-inline: auto;
+  padding-inline: .75rem .3rem;
+  border-radius: 2rem;
   background: #ebe6da;
-  color: #251e19;
+  color: #49372b;
 }
-.services-amenities li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
-  align-content: start;
-  gap: .25rem;
-  font-size: clamp(.9rem, 1.3vw, 1.12rem);
-  line-height: 1.2;
+.amenities-viewport { flex: 1; min-width: 0; overflow: hidden; container-type: inline-size; }
+.amenities-track { display: flex; width: max-content; animation: services-marquee 32s linear infinite; }
+.amenities-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-width: 100cqw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  white-space: nowrap;
 }
-.services-amenities li span {
-  max-width: 100%;
-  hyphens: auto;
-  overflow-wrap: anywhere;
+.amenities-list li { padding-block: .6rem; font-size: .95rem; }
+.amenities-list span { margin-inline: .9rem; color: #98764e; }
+.amenities-toggle {
+  flex: none;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
 }
-.services-amenities .service-icon { display: block; width: clamp(2.35rem, 3.5vw, 2.7rem); }
+.amenities-toggle:is(:hover, :focus-visible) { background: #ded5c4; }
+.services-amenities[data-paused="true"] .amenities-track { animation-play-state: paused; }
+@keyframes services-marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .amenities-track { animation: none; width: auto; }
+  .amenities-list { flex-wrap: wrap; white-space: normal; }
+  .amenities-list li { padding-block: .25rem; }
+  .amenities-list li:last-child span, .amenities-list[aria-hidden="true"], .amenities-toggle { display: none; }
+}
 @media (prefers-reduced-motion: no-preference) {
   .cafe-services::before, .cafe-services::after {
     animation: services-breeze 6s ease-in-out infinite;
@@ -89,7 +108,6 @@
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .service-column:hover .service-icon,
-  .services-amenities li:hover .service-icon { transform: rotateY(360deg); }
 }
 @media (hover: none) and (prefers-reduced-motion: no-preference) {
   .cafe-services .service-icon[data-spinning] {
@@ -102,12 +120,10 @@
 @media (max-width: 850px) {
   .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1rem; }
   .service-column:nth-child(odd) .service-separator { display: none; }
-  .services-amenities { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 1rem; border-radius: 2rem; }
 }
 @media (max-width: 480px) {
   .cafe-services::before, .cafe-services::after { width: 23vw; }
   .services-grid li { padding-inline: .5rem; }
   .services-grid h3 { font-size: 1rem; }
-  .services-amenities { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .75rem; }
-  .services-grid p, .services-amenities li { font-size: .9rem; }
+  .services-grid p { font-size: .9rem; }
 }
