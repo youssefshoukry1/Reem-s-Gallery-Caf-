@@ -20,14 +20,37 @@ export default function HeroConveyor() {
 
   useEffect(() => {
     const track = trackRef.current
+    const keyframes = document.createElement('style')
+    document.head.append(keyframes)
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path')
+    const mobile = window.matchMedia('(max-width: 850px)')
     const observer = new ResizeObserver(([{ contentRect: { width, height } }]) => {
       const point = (x, y) => `${x * width / 330} ${y * height / 470}`
       const curve = `M ${point(425, 100)} C ${point(385, 66)} ${point(350, 65)} ${point(320, 62)} C ${point(196, 32)} ${point(103, 103)} ${point(100, 224)} S ${point(173, 412)} ${point(330, 421)} C ${point(360, 426)} ${point(395, 423)} ${point(425, 410)} L ${point(425, 100)} Z`
-      track.style.setProperty('--motion-path', `path("${curve}")`)
+      const rx = width * .39
+      const ry = height * .27
+      const ellipse = `M ${width / 2 + rx} ${height / 2} a ${rx} ${ry} 0 1 1 ${-2 * rx} 0 a ${rx} ${ry} 0 1 1 ${2 * rx} 0 Z`
+      path.setAttribute('d', mobile.matches ? ellipse : curve)
+      const length = path.getTotalLength()
+      const stops = 128
+      const frames = Array.from({ length: stops + 1 }, (_, index) => {
+        const progress = index / stops
+        const { x, y } = path.getPointAtLength(length * progress)
+        return `${progress * 100}%{transform:translate(${x.toFixed(2)}px,${y.toFixed(2)}px) translate(-50%,-50%)}`
+      })
+      keyframes.textContent = `@keyframes hero-conveyor-path{${frames.join('')}}`
       track.dataset.motionReady = 'true'
     })
     observer.observe(track)
-    return () => observer.disconnect()
+    const visibility = new IntersectionObserver(([entry]) => {
+      track.dataset.offscreen = String(!entry.isIntersecting)
+    })
+    visibility.observe(track)
+    return () => {
+      observer.disconnect()
+      visibility.disconnect()
+      keyframes.remove()
+    }
   }, [])
 
   return (

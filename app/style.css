@@ -171,11 +171,24 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
   --cycle: 32s;
-  animation: hero-conveyor-path var(--cycle) linear infinite reverse;
-  animation-delay: calc(-1 * var(--phase) * var(--cycle));
 }
 .hero-sticker img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.hero-ornaments[data-paused='true'] .hero-sticker { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-reveal {
+    --reveal-distance: 14px;
+    --reveal-opacity: .18;
+    animation: home-reveal .65s ease-out;
+  }
+  .home-reveal:focus-within { animation: none; }
+  @keyframes home-reveal {
+    from { opacity: var(--reveal-opacity); transform: translateY(var(--reveal-distance)); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  .home-reveal { --reveal-distance: 6px; --reveal-opacity: .55; animation-duration: .32s; }
+}
 .hero-motion-control {
   position: absolute;
   z-index: 2;
@@ -198,15 +211,12 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
   .hero-track[data-motion-ready] .hero-sticker {
     left: 0;
     top: 0;
-    transform: none;
-    offset-path: var(--motion-path, none);
-    offset-rotate: 0deg;
+    animation: hero-conveyor-path var(--cycle) linear infinite reverse;
+    animation-delay: calc(-1 * var(--phase) * var(--cycle));
   }
 }
-@keyframes hero-conveyor-path {
-  from { offset-distance: 0%; }
-  to { offset-distance: 100%; }
-}
+.hero-ornaments[data-paused='true'] .hero-sticker,
+.hero-track[data-offscreen='true'] .hero-sticker { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
   .hero-sticker { animation: none; }
   .hero-motion-control { display: none; }
@@ -311,9 +321,6 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
   .hero-track .hero-mobile-orbit { display: block; }
   .hero-sticker { width: clamp(2.15rem, 12%, 3.5rem); }
   .hero-motion-control { inset: auto auto 0 50%; translate: -50% 0; white-space: nowrap; }
-}
-@media (max-width: 850px) and (prefers-reduced-motion: no-preference) {
-  .hero-track[data-motion-ready] .hero-sticker { offset-path: ellipse(39% 27% at 50% 50%); }
 }
 @media (max-width: 850px) and (prefers-reduced-motion: reduce) {
   .hero-photo-ornament { grid-row-end: 3; height: calc(100% - .5rem); }

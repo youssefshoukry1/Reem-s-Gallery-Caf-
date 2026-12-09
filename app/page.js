@@ -2,6 +2,7 @@ import SteamWisps from '../components/ui/steam-wisps'
 import Image from 'next/image'
 import ArtisanOrnament from './artisan-ornament'
 import HeroConveyor from './hero-conveyor'
+import HomeReveal from './home-reveal'
 import HeroNavigation from './hero-navigation'
 import BistroOrbitSection from './bistro-orbit-section'
 import CafeStory from './cafe-story'
@@ -68,6 +69,7 @@ export default function Home() {
           </div>
         </section>
         <BistroOrbitSection />
+        <HomeReveal />
         <CafeStory instagram={instagram} />
         <CafeServices />
         <CafeGallery instagram={instagram} />
