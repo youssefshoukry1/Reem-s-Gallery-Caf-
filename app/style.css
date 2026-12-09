@@ -175,15 +175,22 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
 .hero-sticker img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
 @media (prefers-reduced-motion: no-preference) {
+  .home-main { overflow-x: clip; }
   .home-reveal {
     --reveal-distance: 14px;
     --reveal-opacity: .18;
+    --reveal-x: 0px;
+    --reveal-y: var(--reveal-distance);
     animation: home-reveal .65s ease-out;
   }
+  .cafe-story.home-reveal { --reveal-x: calc(-1 * var(--reveal-distance)); --reveal-y: 0px; }
+  .cafe-gallery.home-reveal { --reveal-x: var(--reveal-distance); --reveal-y: 0px; }
+  .cafe-services.home-reveal, .cafe-footer.home-reveal { --reveal-y: 0px; }
+  .cafe-reviews.home-reveal { --reveal-y: calc(-1 * var(--reveal-distance)); }
   .home-reveal:focus-within { animation: none; }
   @keyframes home-reveal {
-    from { opacity: var(--reveal-opacity); transform: translateY(var(--reveal-distance)); }
-    to { opacity: 1; transform: translateY(0); }
+    from { opacity: var(--reveal-opacity); transform: translate(var(--reveal-x), var(--reveal-y)); }
+    to { opacity: 1; transform: translate(0, 0); }
   }
 }
 @media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
@@ -208,6 +215,9 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
 .hero-motion-control:is(:hover, :focus-visible) { opacity: 1; }
 .hero-motion-control:focus-visible { outline: 2px solid #492738; outline-offset: 2px; }
 @media (prefers-reduced-motion: no-preference) {
+  .hero-ornaments[data-paused='false'] .hero-track[data-motion-ready]:not([data-offscreen='true']) .hero-sticker {
+    will-change: transform;
+  }
   .hero-track[data-motion-ready] .hero-sticker {
     left: 0;
     top: 0;

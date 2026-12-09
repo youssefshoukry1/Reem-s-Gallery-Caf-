@@ -2,6 +2,15 @@
 
 import { useEffect } from 'react'
 
+const revealTargets = [
+  '#bistro',
+  '.cafe-story',
+  '.cafe-services',
+  '.cafe-gallery',
+  '.cafe-reviews',
+  '.cafe-footer',
+].join(', ')
+
 export default function HomeReveal() {
   useEffect(() => {
     if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
@@ -15,7 +24,7 @@ export default function HomeReveal() {
       }
     }, { rootMargin: '0px 0px -40px 0px', threshold: .05 })
 
-    document.querySelectorAll('.story-copy, .services-heading, .gallery-curator h2').forEach(element => {
+    document.querySelectorAll(revealTargets).forEach(element => {
       if (element.getBoundingClientRect().top >= window.innerHeight) observer.observe(element)
     })
     return () => observer.disconnect()

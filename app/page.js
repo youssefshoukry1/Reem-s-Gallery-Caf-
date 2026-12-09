@@ -17,7 +17,7 @@ const instagram = 'https://www.instagram.com/reemgallerycafe/'
 export default function Home() {
   return (
     <>
-      <main>
+      <main className="home-main">
         <section className="hero-design" id="oben" aria-labelledby="hero-title">
           <header className="hero-header" lang="de">
             <a className="hero-brand" href="#oben" aria-label="Reem’s Gallery & Café">
