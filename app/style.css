@@ -179,22 +179,20 @@ footer { background: var(--wine); color: var(--paper); padding-block: 1.75rem; }
   .home-reveal {
     --reveal-distance: 14px;
     --reveal-opacity: .18;
-    --reveal-x: 0px;
-    --reveal-y: var(--reveal-distance);
-    animation: home-reveal .65s ease-out;
+    --reveal-x: var(--reveal-distance);
+    animation: home-reveal .68s ease-out .18s backwards;
   }
-  .cafe-story.home-reveal { --reveal-x: calc(-1 * var(--reveal-distance)); --reveal-y: 0px; }
-  .cafe-gallery.home-reveal { --reveal-x: var(--reveal-distance); --reveal-y: 0px; }
-  .cafe-services.home-reveal, .cafe-footer.home-reveal { --reveal-y: 0px; }
-  .cafe-reviews.home-reveal { --reveal-y: calc(-1 * var(--reveal-distance)); }
+  .cafe-story.home-reveal, .cafe-gallery.home-reveal, .cafe-footer.home-reveal {
+    --reveal-x: calc(-1 * var(--reveal-distance));
+  }
   .home-reveal:focus-within { animation: none; }
   @keyframes home-reveal {
-    from { opacity: var(--reveal-opacity); transform: translate(var(--reveal-x), var(--reveal-y)); }
-    to { opacity: 1; transform: translate(0, 0); }
+    from { opacity: var(--reveal-opacity); transform: translateX(var(--reveal-x)); }
+    to { opacity: 1; transform: translateX(0); }
   }
 }
 @media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
-  .home-reveal { --reveal-distance: 6px; --reveal-opacity: .55; animation-duration: .32s; }
+  .home-reveal { --reveal-distance: 8px; --reveal-opacity: .32; animation-duration: .56s; }
 }
 .hero-motion-control {
   position: absolute;

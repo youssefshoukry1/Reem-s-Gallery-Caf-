@@ -22,7 +22,7 @@ export default function HomeReveal() {
         if (entry.target.contains(document.activeElement)) continue
         entry.target.classList.add('home-reveal')
       }
-    }, { rootMargin: '0px 0px -40px 0px', threshold: .05 })
+    }, { threshold: 0 })
 
     document.querySelectorAll(revealTargets).forEach(element => {
       if (element.getBoundingClientRect().top >= window.innerHeight) observer.observe(element)
