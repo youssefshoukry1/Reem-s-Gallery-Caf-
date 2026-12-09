@@ -43,7 +43,7 @@ export default function CafeStory({ instagram }: { instagram: string }) {
           </defs>
         </svg>
       <figure className="story-photo">
-        <Image src="/images/story-terrace.webp" alt="Illustrative Cafészene auf einer sonnigen Berliner Terrasse"
+        <Image src="/images/story-terrace-guests.webp" alt="Zwei Gäste trinken Kaffee auf einer sonnigen Terrasse"
           fill sizes="(max-width: 860px) 100vw, 45vw" />
       </figure>
         <StoryBranch className="story-branch story-branch-top" />
